@@ -24,6 +24,21 @@
         <p>
             Voici une liste de ces projets :
         </p>
+        <fieldset class="view-switch">
+            <legend>Affichage des projets</legend>
+            <label title="Affichage en colonne">
+                <input type="radio" name="view" aria-label="En colonne" checked>
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M3 4h18v7H3zM3 13h18v7H3z" />
+                </svg>
+            </label>
+            <label title="Affichage en grille">
+                <input type="radio" name="view" id="view-grid" aria-label="En grille, deux projets par ligne">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M3 4h8v7H3zM13 4h8v7h-8zM3 13h8v7H3zM13 13h8v7h-8z" />
+                </svg>
+            </label>
+        </fieldset>
         <article class="card">
             <h2>Je Peux Pas J'ai Musée - 2026-2027</h2>
             <img src="images/jpjm.png" alt="Image du projet Je Peux Pas J'ai Musée" loading="lazy">
